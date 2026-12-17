@@ -1,0 +1,15 @@
+{
+  "name": "monorepo-go-react",
+  "private": true,
+  "packageManager": "pnpm@11.28.5",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "check-types": "turbo run check-types"
+  },
+  "devDependencies": {
+    "turbo": "^2.11.0"
+  }
+}

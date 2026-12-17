@@ -1,0 +1,13 @@
+root = "."
+tmp_dir = "tmp"
+
+[build]
+cmd = "go build -o ./tmp/api ."
+entrypoint = ["./tmp/api"]
+include_ext = ["go"]
+exclude_dir = ["bin", "tmp", "node_modules", ".turbo"]
+exclude_regex = ["_test\\.go$"]
+send_interrupt = true
+
+[misc]
+clean_on_exit = true

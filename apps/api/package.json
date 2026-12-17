@@ -1,0 +1,10 @@
+{
+  "name": "api",
+  "private": true,
+  "scripts": {
+    "dev": "go tool air",
+    "build": "go build -o bin/api .",
+    "test": "go test ./...",
+    "lint": "go vet ./..."
+  }
+}
