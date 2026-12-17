@@ -4,15 +4,17 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Commands
 
-Run these from the repo root. Each one goes through Turborepo.
+Run these from the repo root. All but `install` and the `format` scripts go through Turborepo.
 
 ```bash
 pnpm install
 pnpm dev            # React on :3000, Go API on :8080, both with live reload
 pnpm build          # apps/app/dist and apps/api/bin/api
 pnpm test           # Go tests only; the React app has no test runner
-pnpm lint           # go vet only; the React app has no linter
+pnpm lint           # oxlint for the React app, go vet for the API
 pnpm check-types    # tsc, React app only
+pnpm format         # oxfmt on the whole repo except Go; use gofmt for Go
+pnpm format:check   # same, without writing
 ```
 
 Limit a command to one package with `--filter=app` or `--filter=api`.

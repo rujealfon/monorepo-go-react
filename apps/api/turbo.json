@@ -5,19 +5,44 @@
     "build": {
       "outputs": ["bin/**"],
       "env": ["GOOS", "GOARCH", "GOFLAGS", "CGO_ENABLED", "GOTOOLCHAIN"],
-      "passThroughEnv": ["GOPATH", "GOCACHE", "GOMODCACHE", "GOPROXY", "GOPRIVATE"]
+      "passThroughEnv": [
+        "GOPATH",
+        "GOCACHE",
+        "GOMODCACHE",
+        "GOPROXY",
+        "GOPRIVATE"
+      ]
     },
     "test": {
       "env": ["GOOS", "GOARCH", "GOFLAGS", "CGO_ENABLED", "GOTOOLCHAIN"],
-      "passThroughEnv": ["GOPATH", "GOCACHE", "GOMODCACHE", "GOPROXY", "GOPRIVATE"]
+      "passThroughEnv": [
+        "GOPATH",
+        "GOCACHE",
+        "GOMODCACHE",
+        "GOPROXY",
+        "GOPRIVATE"
+      ]
     },
     "lint": {
       "env": ["GOOS", "GOARCH", "GOFLAGS", "CGO_ENABLED", "GOTOOLCHAIN"],
-      "passThroughEnv": ["GOPATH", "GOCACHE", "GOMODCACHE", "GOPROXY", "GOPRIVATE"]
+      "passThroughEnv": [
+        "GOPATH",
+        "GOCACHE",
+        "GOMODCACHE",
+        "GOPROXY",
+        "GOPRIVATE"
+      ]
     },
     "dev": {
       "env": ["GOOS", "GOARCH", "GOFLAGS", "CGO_ENABLED", "GOTOOLCHAIN"],
-      "passThroughEnv": ["GOPATH", "GOCACHE", "GOMODCACHE", "GOPROXY", "GOPRIVATE", "PORT"]
+      "passThroughEnv": [
+        "GOPATH",
+        "GOCACHE",
+        "GOMODCACHE",
+        "GOPROXY",
+        "GOPRIVATE",
+        "PORT"
+      ]
     }
   }
 }
